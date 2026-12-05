@@ -1,22 +1,22 @@
 {
-  "calculation_date": "2026-12-01",
-  "base_date": "2026-11-27",
-  "end_date": "2026-12-02",
+  "calculation_date": "2026-12-05",
+  "base_date": "2026-12-04",
+  "end_date": "2026-12-06",
   "markets": [
     {
       "name": "S&P 500",
       "region": "EUA",
       "up": {
-        "name": "Seagate Technology",
-        "ticker": "STX",
-        "pct": 10.58
+        "name": "3M",
+        "ticker": "MMM",
+        "pct": 0.0
       },
       "down": {
-        "name": "Lululemon Athletica",
-        "ticker": "LULU",
-        "pct": -6.43
+        "name": "Zoetis",
+        "ticker": "ZTS",
+        "pct": 0.0
       },
-      "coverage": 502,
+      "coverage": 503,
       "total": 503
     },
     {
@@ -39,14 +39,14 @@
       "name": "ASIAN TITANS 50",
       "region": "ÁSIA-PACÍFICO",
       "up": {
-        "name": "SK Hynix",
-        "ticker": "000660.KS",
-        "pct": 15.72
+        "name": "Toyota Motor",
+        "ticker": "7203.T",
+        "pct": 0.0
       },
       "down": {
-        "name": "Xiaomi",
-        "ticker": "1810.HK",
-        "pct": -6.33
+        "name": "Public Bank",
+        "ticker": "1295.KL",
+        "pct": 0.0
       },
       "coverage": 50,
       "total": 50
