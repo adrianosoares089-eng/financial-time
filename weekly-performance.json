@@ -1,7 +1,7 @@
 {
-  "calculation_date": "2026-12-08",
+  "calculation_date": "2026-12-10",
   "base_date": "2026-12-04",
-  "end_date": "2026-12-09",
+  "end_date": "2026-12-11",
   "markets": [
     {
       "name": "S&P 500",
@@ -9,12 +9,12 @@
       "up": {
         "name": "Charter Communications",
         "ticker": "CHTR",
-        "pct": 17.35
+        "pct": 16.7
       },
       "down": {
-        "name": "Bloom Energy",
-        "ticker": "BE",
-        "pct": -13.16
+        "name": "Ciena",
+        "ticker": "CIEN",
+        "pct": -17.32
       },
       "coverage": 503,
       "total": 503
@@ -25,12 +25,12 @@
       "up": {
         "name": "Prosus",
         "ticker": "PRX.AS",
-        "pct": 3.8
+        "pct": 2.91
       },
       "down": {
-        "name": "Rheinmetall",
-        "ticker": "RHM.DE",
-        "pct": -4.97
+        "name": "Hermès",
+        "ticker": "RMS.PA",
+        "pct": -5.11
       },
       "coverage": 50,
       "total": 50
@@ -39,14 +39,14 @@
       "name": "ASIAN TITANS 50",
       "region": "ÁSIA-PACÍFICO",
       "up": {
-        "name": "Meituan",
-        "ticker": "3690.HK",
-        "pct": 6.02
+        "name": "LG Chem",
+        "ticker": "051910.KS",
+        "pct": 16.74
       },
       "down": {
         "name": "Delta Electronics",
         "ticker": "2308.TW",
-        "pct": -10.42
+        "pct": -13.33
       },
       "coverage": 50,
       "total": 50
