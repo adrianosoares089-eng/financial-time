@@ -1,36 +1,36 @@
 {
-  "calculation_date": "2026-12-16",
-  "base_date": "2026-12-11",
-  "end_date": "2026-12-17",
+  "calculation_date": "2026-12-19",
+  "base_date": "2026-12-18",
+  "end_date": "2026-12-20",
   "markets": [
     {
       "name": "S&P 500",
       "region": "EUA",
       "up": {
-        "name": "Jabil",
-        "ticker": "JBL",
-        "pct": 17.34
+        "name": "3M",
+        "ticker": "MMM",
+        "pct": 0.0
       },
       "down": {
-        "name": "Take-Two Interactive",
-        "ticker": "TTWO",
-        "pct": -12.34
+        "name": "Zoetis",
+        "ticker": "ZTS",
+        "pct": 0.0
       },
-      "coverage": 502,
+      "coverage": 503,
       "total": 503
     },
     {
       "name": "EURO STOXX 50",
       "region": "EUROPA",
       "up": {
-        "name": "Bayer",
-        "ticker": "BAYN.DE",
-        "pct": 3.67
+        "name": "Adidas",
+        "ticker": "ADS.DE",
+        "pct": 0.0
       },
       "down": {
-        "name": "LVMH Moët Hennessy Louis Vuitton",
-        "ticker": "MC.PA",
-        "pct": -7.22
+        "name": "UniCredit",
+        "ticker": "UCG.MI",
+        "pct": 0.0
       },
       "coverage": 50,
       "total": 50
@@ -39,14 +39,14 @@
       "name": "ASIAN TITANS 50",
       "region": "ÁSIA-PACÍFICO",
       "up": {
-        "name": "SoftBank Group",
-        "ticker": "9984.T",
-        "pct": 5.85
+        "name": "Toyota Motor",
+        "ticker": "7203.T",
+        "pct": 0.0
       },
       "down": {
-        "name": "Infosys",
-        "ticker": "INFY.NS",
-        "pct": -6.33
+        "name": "Public Bank",
+        "ticker": "1295.KL",
+        "pct": 0.0
       },
       "coverage": 50,
       "total": 50
