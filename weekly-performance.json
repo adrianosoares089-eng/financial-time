@@ -1,7 +1,7 @@
 {
-  "calculation_date": "2026-12-19",
+  "calculation_date": "2026-12-20",
   "base_date": "2026-12-18",
-  "end_date": "2026-12-20",
+  "end_date": "2026-12-21",
   "markets": [
     {
       "name": "S&P 500",
@@ -16,7 +16,7 @@
         "ticker": "ZTS",
         "pct": 0.0
       },
-      "coverage": 503,
+      "coverage": 502,
       "total": 503
     },
     {
