@@ -1,7 +1,7 @@
 {
-  "calculation_date": "2026-12-20",
+  "calculation_date": "2026-12-21",
   "base_date": "2026-12-18",
-  "end_date": "2026-12-21",
+  "end_date": "2026-12-22",
   "markets": [
     {
       "name": "S&P 500",
@@ -39,14 +39,14 @@
       "name": "ASIAN TITANS 50",
       "region": "ÁSIA-PACÍFICO",
       "up": {
-        "name": "Toyota Motor",
-        "ticker": "7203.T",
-        "pct": 0.0
+        "name": "Hyundai Motor",
+        "ticker": "005380.KS",
+        "pct": 14.13
       },
       "down": {
         "name": "Public Bank",
         "ticker": "1295.KL",
-        "pct": 0.0
+        "pct": -1.36
       },
       "coverage": 50,
       "total": 50
