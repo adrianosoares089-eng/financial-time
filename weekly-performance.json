@@ -1,7 +1,7 @@
 {
-  "calculation_date": "2026-12-24",
+  "calculation_date": "2026-12-25",
   "base_date": "2026-12-18",
-  "end_date": "2026-12-25",
+  "end_date": "2026-12-26",
   "markets": [
     {
       "name": "S&P 500",
@@ -9,12 +9,12 @@
       "up": {
         "name": "HP Inc.",
         "ticker": "HPQ",
-        "pct": 7.27
+        "pct": 10.35
       },
       "down": {
         "name": "Cadence Design Systems",
         "ticker": "CDNS",
-        "pct": -14.08
+        "pct": -13.79
       },
       "coverage": 503,
       "total": 503
@@ -30,7 +30,7 @@
       "down": {
         "name": "ASML Holding",
         "ticker": "ASML.AS",
-        "pct": -3.43
+        "pct": -4.57
       },
       "coverage": 50,
       "total": 50
@@ -46,7 +46,7 @@
       "down": {
         "name": "Tokyo Electron",
         "ticker": "8035.T",
-        "pct": -5.12
+        "pct": -6.79
       },
       "coverage": 50,
       "total": 50
