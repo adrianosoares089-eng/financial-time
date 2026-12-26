@@ -1,20 +1,20 @@
 {
-  "calculation_date": "2026-12-25",
-  "base_date": "2026-12-18",
-  "end_date": "2026-12-26",
+  "calculation_date": "2026-12-26",
+  "base_date": "2026-12-25",
+  "end_date": "2026-12-27",
   "markets": [
     {
       "name": "S&P 500",
       "region": "EUA",
       "up": {
-        "name": "HP Inc.",
-        "ticker": "HPQ",
-        "pct": 10.35
+        "name": "3M",
+        "ticker": "MMM",
+        "pct": 0.0
       },
       "down": {
-        "name": "Cadence Design Systems",
-        "ticker": "CDNS",
-        "pct": -13.79
+        "name": "Zoetis",
+        "ticker": "ZTS",
+        "pct": 0.0
       },
       "coverage": 503,
       "total": 503
@@ -23,14 +23,14 @@
       "name": "EURO STOXX 50",
       "region": "EUROPA",
       "up": {
-        "name": "Mercedes-Benz Group",
-        "ticker": "MBG.DE",
-        "pct": 7.91
+        "name": "Adidas",
+        "ticker": "ADS.DE",
+        "pct": 0.0
       },
       "down": {
-        "name": "ASML Holding",
-        "ticker": "ASML.AS",
-        "pct": -4.57
+        "name": "UniCredit",
+        "ticker": "UCG.MI",
+        "pct": 0.0
       },
       "coverage": 50,
       "total": 50
@@ -39,14 +39,14 @@
       "name": "ASIAN TITANS 50",
       "region": "ÁSIA-PACÍFICO",
       "up": {
-        "name": "Hyundai Motor",
-        "ticker": "005380.KS",
-        "pct": 19.82
+        "name": "Toyota Motor",
+        "ticker": "7203.T",
+        "pct": 0.0
       },
       "down": {
-        "name": "Tokyo Electron",
-        "ticker": "8035.T",
-        "pct": -6.79
+        "name": "Public Bank",
+        "ticker": "1295.KL",
+        "pct": 0.0
       },
       "coverage": 50,
       "total": 50
